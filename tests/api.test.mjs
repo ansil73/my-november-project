@@ -33,3 +33,5 @@ try{
  const r=await mf.dispatchFetch(base+'/api/market',{headers:{'cf-access-jwt-assertion':await jwt('alice')}});const market=await r.json();assert.equal(market.mode,'demo');assert.equal(market.marketTimestamp,null);assert.equal(market.automaticUpdates,false);assert.equal(r.headers.get('Cache-Control'),'private, no-store');assert.equal(r.headers.get('X-Content-Type-Options'),'nosniff');
  console.log('PASS: production Worker auth, origin validation, record isolation, persistence, idempotency, deletion, rate limiting and demo-data integrity.');
 }finally{await mf.dispose()}
+
+await import('./owner-login.test.mjs');

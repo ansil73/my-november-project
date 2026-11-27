@@ -1,5 +1,7 @@
 # MarketScope India — self-hosted export
 
+**No-card login:** use [NO_CARD_SETUP.md](NO_CARD_SETUP.md) to sign in with your own randomly generated owner key. It does not require activating Cloudflare Access. This replaces the older manual's Access setup steps; the existing database and deployment remain usable.
+
 Start with [OWNER_MANUAL.md](OWNER_MANUAL.md) for Windows, GitHub Desktop, Cloudflare Workers, D1, Access, backups and recovery.
 
 This is a separate export of the private ChatGPT Sites project. It has not been deployed to your Cloudflare account. GitHub pushes do not update the original Site.
